@@ -1,0 +1,14 @@
+{
+  "name": "runapi",
+  "version": "0.1.0",
+  "description": "Discover AI models and create media tasks with RunAPI through browser-based OAuth.",
+  "author": {
+    "name": "RunAPI",
+    "email": "contact@runapi.ai"
+  },
+  "homepage": "https://runapi.ai",
+  "repository": "https://github.com/runapi-ai/runapi-plugin",
+  "license": "Apache-2.0",
+  "keywords": ["runapi", "mcp", "oauth", "ai", "media"],
+  "mcpServers": "./.mcp.json"
+}
