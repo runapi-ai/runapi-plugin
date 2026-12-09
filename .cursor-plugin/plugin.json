@@ -1,6 +1,6 @@
 {
   "name": "runapi",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Discover AI models and create media tasks with RunAPI through browser-based OAuth.",
   "author": {
     "name": "RunAPI",
